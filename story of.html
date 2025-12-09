@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Story in the Book - Kenneth Carman</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Pacifico', cursive;
+    background: url('white_sand.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .story-container {
+    display: flex;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 25px;
+    padding: 40px;
+    max-width: 900px;
+    width: 100%;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    animation: fadeIn 1s ease forwards;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .profile {
+    flex: 0 0 150px;
+    text-align: center;
+  }
+
+  .profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+  }
+
+  .profile img:hover {
+    transform: scale(1.05);
+  }
+
+  .story-content {
+    flex: 1;
+  }
+
+  h1 {
+    font-size: 2.8rem;
+    color: #a67c52;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #8b5e3c;
+  }
+
+  p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #5c4438;
+  }
+
+  .footer {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #8b5e3c;
+  }
+
+  @media(max-width: 768px) {
+    .story-container {
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 20px;
+    }
+    .profile {
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.6rem; }
+    p { font-size: 1rem; }
+    .profile img { width: 120px; height: 120px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="story-container">
+  <div class="profile">
+    <img src="B.jpg" alt="Profile Image">
+  </div>
+  <div class="story-content">
+    <h1>The Story in the Book</h1>
+    <h2>Chapter 1</h2>
+    <p>
+      Molly had been staring out of her window for about an hour now. On her desk, between copies of 
+      <i>Nature</i>, <i>New Scientist</i>, and other journals, was a well-thumbed copy of <cite>On The Road</cite>. 
+      It had been her favorite book since college, reminding her of freedom beyond her walls.
+    </p>
+    <p>
+      She had spent the last ten years in this room, sitting under a poster quoting Oscar Wilde: 
+      "Work is the refuge of people who have nothing better to do". Many praised her work unraveling llama 
+      <ins>DNA</ins>, yet Molly felt there was more to life than science alone.
+    </p>
+    <div class="footer">
+      <p>Submitted by: KENNETH CARMAN</p>
+      <p>BSIT-1F</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Gallery — My Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      background-image: url('background.jpg'); /* optional background image */
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: rgba(76, 175, 80, 0.8);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background-color: rgba(51, 51, 51, 0.9);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 15px;
+      transition: color 0.3s, background-color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #a0d8ef;
+      background-color: rgba(255,255,255,0.2);
+      border-radius: 4px;
+    }
+    main {
+      padding: 20px;
+      background-color: rgba(255,255,255,0.90);
+      max-width: 1200px;
+      margin: 40px auto;
+      border-radius: 8px;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+    .gallery-item {
+      width: calc(33.333% - 30px);
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    /* Make all images the same size */
+    .gallery-item img {
+      width: 100%;
+      height: 200px;       /* fixed height */
+      object-fit: cover;   /* crop images uniformly */
+      display: block;
+    }
+    .gallery-item .caption {
+      padding: 10px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    @media (max-width: 900px) {
+      .gallery-item {
+        width: calc(50% - 20px);
+      }
+    }
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+      .gallery-item {
+        width: 100%;
+      }
+    }
+    footer {
+      background-color: rgba(244, 244, 244, 0.9);
+      text-align: center;
+      padding: 15px;
+      border-top: 1px solid #ddd;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Family Gallery</h1>
+    <p>Memories & moments with loved ones 💖</p>
+  </header>
+
+   <nav>
+    <ul>
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="album.html">PROJECTS</a></li>
+      <li><a href="collection.html">ALBUM</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="blog.html">BLOG</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="terms.html">TERMS</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="gallery">
+      
+      <!-- Photo 1 -->
+      <div class="gallery-item">
+        <img src="ER.jpg" alt="Family Gathering 2023">
+      </div>
+
+      <!-- Photo 2 -->
+      <div class="gallery-item">
+        <img src="RT.jpg" alt="Beach Day 2024">
+      </div>
+
+      <!-- Photo 3 -->
+      <div class="gallery-item">
+        <img src="TR.jpg" alt="Birthday Celebration">
+      </div>
+      
+      <!-- Photo 4 -->
+      <div class="gallery-item">
+        <img src="TY.jpg" alt="Holiday Reunion">
+      </div>
+      
+      <!-- Photo 5 -->
+      <div class="gallery-item">
+        <img src="YT.jpg" alt="Graduation Day">
+      </div>
+      
+      <!-- Photo 6 -->
+      <div class="gallery-item">
+        <img src="YU.jpg" alt="Picnic Outing">
+      </div>
+      
+      <!-- Photo 7 -->
+      <div class="gallery-item">
+        <img src="UY.jpg" alt="Christmas 2025">
+      </div>
+      
+      <!-- Photo 8 -->
+      <div class="gallery-item">
+        <img src="RE.jpg" alt="New Year Celebration">
+      </div>
+      
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Family Gallery. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

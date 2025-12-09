@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — My Simple Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      background-image: url('background.jpg'); /* same background as home */
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: rgba(76, 175, 80, 0.8);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background-color: rgba(51, 51, 51, 0.9);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 15px;
+      transition: color 0.3s, background-color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #a0d8ef;
+      background-color: rgba(255,255,255,0.2);
+      border-radius: 4px;
+    }
+    main {
+      padding: 20px;
+      background-color: rgba(255,255,255,0.90);
+      max-width: 800px;
+      margin: 40px auto;
+      border-radius: 8px;
+    }
+    .post {
+      margin-bottom: 40px;
+    }
+    .post h2 {
+      margin-bottom: 5px;
+      color: #4CAF50;
+    }
+    .post .meta {
+      font-size: 0.9em;
+      color: #666;
+      margin-bottom: 15px;
+    }
+    .post p {
+      margin-bottom: 15px;
+    }
+    footer {
+      background-color: rgba(244, 244, 244, 0.9);
+      text-align: center;
+      padding: 15px;
+      border-top: 1px solid #ddd;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      body {
+        background-attachment: scroll;
+      }
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+      nav ul li {
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Blog</h1>
+    <p>Thoughts, updates & more</p>
+  </header>
+
+  
+   <nav>
+    <ul>
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="album.html">PROJECTS</a></li>
+      <li><a href="collection.html">ALBUM</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="blog.html">BLOG</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="terms.html">TERMS</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Example blog post -->
+    <div class="post">
+      <h2>My First Blog Post</h2>
+      <p class="meta">Published on December 8, 2025</p>
+      <p>Welcome to my blog! This is where I’ll share updates about my art, projects, thoughts, and more. Stay tuned for more posts 😊</p>
+    </div>
+
+    <!-- Another example post -->
+    <div class="post">
+      <h2>Another Post Title</h2>
+      <p class="meta">Published on November 30, 2025</p>
+      <p>This is another example post. You can write about anything — your hobbies, your projects, or memories.</p>
+    </div>
+
+    <!-- Add more posts below by copying the block above -->
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Simple Website. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

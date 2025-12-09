@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Story in the Book</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('gff.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .story-container {
+      background-color: rgba(255, 255, 255, 0.95);
+      color: #333;
+      max-width: 900px;
+      width: 100%;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+      overflow: hidden;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      text-align: center;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    hr {
+      border: 0;
+      border-top: 2px solid #222;
+      width: 50%;
+      margin: 20px auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #555;
+    }
+
+    p {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    /* Fixed and responsive profile image */
+    .story-container img {
+      display: block;
+      margin: 20px auto;
+      width: 120px;      /* fixed width */
+      height: 120px;     /* fixed height */
+      border-radius: 50%;
+      object-fit: cover; /* keeps image proportional */
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    }
+
+    .footer {
+      text-align: center;
+      font-weight: bold;
+      margin-top: 30px;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .story-container {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      h2 {
+        font-size: 1.6rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      /* Smaller profile image on mobile */
+      .story-container img {
+        width: 90px;
+        height: 90px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="story-container">
+    <h1>The Story in the Book</h1>
+    <hr>
+    <h2>Chapter 1</h2>
+    <p>
+      Molly had been staring out of her window for about an hour now. On her desk, lying between the copies of 
+      <i>Nature</i>, <i>New Scientist</i>, and all the other scientific journals her work had appeared in, 
+      was a well-thumbed copy of <cite>On The Road</cite>. It had been Molly's favourite book since college, 
+      and the longer she spent in these four walls, the more she felt she needed to be free.
+    </p>
+    <p>
+      She had spent the last ten years in this room, sitting under a poster with an Oscar Wilde quote proclaiming that 
+      "Work is the refuge of people who have nothing better to do". Although many considered her pioneering work, 
+      unraveling the secrets of the llama <ins>DNA</ins>, to be an outstanding achievement, Molly <i>did</i> think 
+      she had something better to do.
+    </p>
+    <img src="wr.jpg" alt="Profile Image">
+    <div class="footer">
+      <p>Submitted by: RYAN BUNGALSO</p>
+      <p>BSIT-1F</p>
+    </div>
+  </div>
+</body>
+</html>

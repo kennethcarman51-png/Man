@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — My Simple Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      background-image: url('background.jpg'); /* same background as home */
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: rgba(76, 175, 80, 0.8);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background-color: rgba(51, 51, 51, 0.9);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 15px;
+      transition: color 0.3s, background-color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #a0d8ef;
+      background-color: rgba(255,255,255,0.2);
+      border-radius: 4px;
+    }
+    main {
+      padding: 20px;
+      background-color: rgba(255,255,255,0.90);
+      max-width: 800px;
+      margin: 40px auto;
+      border-radius: 8px;
+    }
+    .faq-item {
+      margin-bottom: 20px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 15px;
+    }
+    .faq-question {
+      font-size: 1.1em;
+      font-weight: bold;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+    .faq-answer {
+      margin-left: 15px;
+    }
+    @media (max-width: 768px) {
+      body {
+        background-attachment: scroll;
+      }
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+      nav ul li {
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Frequently Asked Questions (FAQ)</h1>
+    <p>Got questions? Here are some common answers — feel free to reach out if you need more info.</p>
+  </header>
+
+  
+   <nav>
+    <ul>
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="album.html">PROJECTS</a></li>
+      <li><a href="collection.html">ALBUM</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="blog.html">BLOG</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="terms.html">TERMS</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- Example FAQ item 1 -->
+    <div class="faq-item">
+      <div class="faq-question">What is this website about?</div>
+      <div class="faq-answer">
+        <p>This website is a personal portfolio showcasing my works, projects, and interests — like drawing, spoken‑word, and more.</p>
+      </div>
+    </div>
+
+    <!-- Example FAQ item 2 -->
+    <div class="faq-item">
+      <div class="faq-question">How can I contact you?</div>
+      <div class="faq-answer">
+        <p>You can go to the Contact page via the navigation menu and find my contact details there. Feel free to send a message anytime!</p>
+      </div>
+    </div>
+
+    <!-- Example FAQ item 3 -->
+    <div class="faq-item">
+      <div class="faq-question">Who is your adviser?</div>
+      <div class="faq-answer">
+        <p>Sherwin Sangalang.</p>
+      </div>
+    </div>
+
+    <!-- Add more FAQ items as needed -->
+
+  </main>
+
+  <footer style="background-color: rgba(244, 244, 244, 0.9); text-align: center; padding: 15px; border-top: 1px solid #ddd; margin-top: 40px;">
+    <p>&copy; 2025 My Simple Website. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

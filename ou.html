@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Burger Order Form</title>
+    <style>
+        html, body {
+          margin: 0;
+          padding: 0;
+          height: 100%;
+          width: 100%;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            font-style: italic;   /* ← make text italic */
+            background: url('ihh.jpg') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 80vh;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* Form container with white background */
+        form {
+            background-color: rgba(255, 255, 255, 0.95);
+            border: 2px solid #000;
+            padding: 30px;
+            width: 700px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            border-radius: 10px;
+        }
+
+        /* Form element styles */
+        label, input, select, textarea {
+            display: block;
+            width: 100%;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            display: inline-block;
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .small-input {
+            width: 200px;
+            display: inline-block;
+        }
+
+        .flavor-qty {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .flavor-qty input[type="number"] {
+            width: 100px;
+            margin-left: 20px;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            background-color: #e03e00;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #b73200;
+        }
+
+        img {
+            display: block;
+            margin: 0 auto 30px auto;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <h1>Burger Order Form</h1>
+
+    <!-- Optional burger image -->
+    <img src="ehhh.png" alt="Burger Image">
+
+    <label for="firstName">First Name:</label>
+    <input type="text" id="firstName" name="firstName" required>
+
+    <label for="lastName">Last Name:</label>
+    <input type="text" id="lastName" name="lastName" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="contact">Contact Number:</label>
+    <input type="tel" id="contact" name="contact" required>
+
+    <label for="date">Preferred Delivery Date:</label>
+    <input type="date" id="date" name="date" required>
+
+    <label>Burger Size:</label>
+    <label><input type="radio" name="size" value="small" required> Small</label>
+    <label><input type="radio" name="size" value="medium"> Medium</label>
+    <label><input type="radio" name="size" value="large"> Large</label>
+
+    <label>Type of Burger:</label>
+    <div class="flavor-qty">
+        <input type="checkbox" name="type" value="cheeseburger"> Cheeseburger (Php 120.00)
+        <input type="number" name="qty_cheeseburger" min="0" value="0">
+    </div>
+    <div class="flavor-qty">
+        <input type="checkbox" name="type" value="baconburger"> Bacon Burger (Php 150.00)
+        <input type="number" name="qty_baconburger" min="0" value="0">
+    </div>
+    <div class="flavor-qty">
+        <input type="checkbox" name="type" value="veggieburger"> Veggie Burger (Php 110.00)
+        <input type="number" name="qty_veggieburger" min="0" value="0">
+    </div>
+
+    <label for="credit">Credit Card Number:</label>
+    <input type="text" id="credit" name="credit" required>
+
+    <label for="pin">PIN:</label>
+    <input type="password" id="pin" name="pin" required>
+
+    <label for="notes">Additional Note:</label>
+    <textarea id="notes" name="notes"></textarea>
+
+    <button type="submit">Submit Order</button>
+</form>
+
+<!-- Receipt output container -->
+<div id="receipt" style="display:none; margin-top:30px; padding:20px; background:#fff; border:2px solid #000; width:700px; box-sizing:border-box;">
+  <h2>Receipt</h2>
+  <div id="receipt-items"></div>
+  <p><strong>Total: Php <span id="receipt-total">0</span></strong></p>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const form = document.querySelector('form');
+    form.addEventListener('submit', function(evt) {
+      evt.preventDefault();
+
+      let total = 0;
+      let items = [];
+
+      // Cheeseburger
+      const cb = form.querySelector('input[name="type"][value="cheeseburger"]');
+      const qtyCb = form.querySelector('input[name="qty_cheeseburger"]');
+      if (cb.checked && qtyCb.value > 0) {
+        const qty = parseInt(qtyCb.value);
+        items.push(`Cheeseburger × ${qty} = Php ${qty * 120}`);
+        total += qty * 120;
+      }
+
+      // Bacon Burger
+      const bb = form.querySelector('input[name="type"][value="baconburger"]');
+      const qtyBb = form.querySelector('input[name="qty_baconburger"]');
+      if (bb.checked && qtyBb.value > 0) {
+        const qty = parseInt(qtyBb.value);
+        items.push(`Bacon Burger × ${qty} = Php ${qty * 150}`);
+        total += qty * 150;
+      }
+
+      // Veggie Burger
+      const vb = form.querySelector('input[name="type"][value="veggieburger"]');
+      const qtyVb = form.querySelector('input[name="qty_veggieburger"]');
+      if (vb.checked && qtyVb.value > 0) {
+        const qty = parseInt(qtyVb.value);
+        items.push(`Veggie Burger × ${qty} = Php ${qty * 110}`);
+        total += qty * 110;
+      }
+
+      if (items.length === 0) {
+        alert('Please select at least one burger with quantity.');
+        return;
+      }
+
+      const receiptItemsDiv = document.getElementById('receipt-items');
+      receiptItemsDiv.innerHTML = '';
+      items.forEach(line => {
+        const p = document.createElement('p');
+        p.textContent = line;
+        receiptItemsDiv.appendChild(p);
+      });
+
+      document.getElementById('receipt-total').textContent = total;
+      document.getElementById('receipt').style.display = 'block';
+    });
+  });
+</script>
+
+</body>
+</html>

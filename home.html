@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — My Simple Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #333;
+    }
+    header {
+      background-color: rgba(76, 175, 80, 0.8);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background-color: rgba(51, 51, 51, 0.9);
+    }
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #a0d8ef;
+    }
+    main {
+      padding: 20px;
+      background-color: rgba(255,255,255,0.85);
+      max-width: 800px;
+      margin: 40px auto;
+      border-radius: 8px;
+    }
+    footer {
+      background-color: rgba(244, 244, 244, 0.9);
+      text-align: center;
+      padding: 15px;
+      border-top: 1px solid #ddd;
+    }
+    @media (max-width: 768px) {
+      body {
+        background-attachment: scroll;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Website</h1>
+    <p>Welcome! This is the home page. Explore around to see my info and works.</p>
+  </header>
+
+ <nav>
+  <ul>
+    <li><a href="home.html" class="btn">HOME</a></li>
+    <li><a href="album.html" class="btn">PROJECTS</a></li>
+    <li><a href="collection.html" class="btn">ALBUM</a></li>
+    <li><a href="contact.html" class="btn">CONTACT</a></li>
+    <li><a href="about.html" class="btn">ABOUT</a></li>
+    <li><a href="services.html" class="btn">SERVICES</a></li>
+    <li><a href="blog.html" class="btn">BLOG</a></li>
+    <li><a href="gallery.html" class="btn">GALLERY</a></li>
+    <li><a href="faq.html" class="btn">FAQ</a></li>
+    <li><a href="terms.html" class="btn">TERMS</a></li>
+  </ul>
+</nav>
+
+
+  <main>
+    <section id="home-intro">
+      <h2>Welcome</h2>
+      <p>Welcome to My Website
+	  Thanks for dropping by — I’m excited to share my world with you.
+	  Here, you’ll find works I’ve created, stories about what I love, 
+	  and a peek into what I’m passionate about — whether it’s art, 
+	  spoken word, basketball, or personal projects.
+	  Take a look around, explore the pages, and feel free to reach out if anything catches your eye.
+	  I hope you enjoy your stay!l.</p>
+    </section>
+
+    <section id="latest">
+      <h2>Latest Update</h2>
+      <p>Other updates are coming.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Simple Website. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

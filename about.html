@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me — My Simple Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      background-image: url('background.jpg'); /* same background as home page */
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: rgba(76, 175, 80, 0.8);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background-color: rgba(51, 51, 51, 0.9);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 15px;
+      transition: color 0.3s, background-color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #a0d8ef;
+      background-color: rgba(255,255,255,0.2);
+      border-radius: 4px;
+    }
+    main {
+      padding: 20px;
+      background-color: rgba(255,255,255,0.90);
+      max-width: 800px;
+      margin: 40px auto;
+      border-radius: 8px;
+    }
+    .profile-img {
+      display: block;
+      max-width: 200px;
+      margin: 0 auto 20px auto;
+      border-radius: 50%;
+      border: 4px solid rgba(76,175,80,0.8);
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    .section h2 {
+      margin-bottom: 10px;
+      color: #4CAF50;
+    }
+    footer {
+      background-color: rgba(244, 244, 244, 0.9);
+      text-align: center;
+      padding: 15px;
+      border-top: 1px solid #ddd;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      body {
+        background-attachment: scroll;
+      }
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+      nav ul li {
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>About Me</h1>
+    <p>Hello! Get to know me below 👇</p>
+  </header>
+
+  
+   <nav>
+    <ul>
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="album.html">PROJECTS</a></li>
+      <li><a href="collection.html">ALBUM</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="blog.html">BLOG</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="terms.html">TERMS</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="section">
+      <!-- Profile picture: update the src to your image -->
+      <img src="oki.jpeg" alt="My Photo" class="profile-img" />
+      <h2>Hi, I'm Mark Winard S. Rovera</h2>
+      <p>I'm a basketball, based in my experience. Welcome to my personal website. Here you'll find my works, interests, and contact info.</p>
+    </div>
+
+    <div class="section">
+      <h2>About Me</h2>
+      <p>I love drawing and spoken word, and I’m passionate about basketball. I enjoy to play chess.</p>
+      <p>Here are a few things about me:</p>
+      <ul>
+        <li>🎨 I enjoy drawing and creating art</li>
+        <li>💬 I love spoken word and creative writing</li>
+        <li>🏀 Basketball is my sport — I enjoy playing whenever I can</li>
+        <li>📚 I like learning new skills and exploring different hobbies</li>
+        <li>🌍 I’m curious about the world and always looking to grow</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>What I Do / My Work</h2>
+      <p>I'm busy because in more projects and activity</p>
+    </div>
+
+    <div class="section">
+      <h2>Contact / Reach Out</h2>
+      <p>If you want to get in touch, you can visit the <a href="contact.html">Contact</a> page, or reach me at: [your‑email@example.com]</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mark Winard Rovera. All rights reserved.</p>
+  </footer>
+
+</bo

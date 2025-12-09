@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Simple Website (with animation + design)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+
+      background-color: #f4f4f4;
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+
+      /* Fade‑in on page load */
+      opacity: 0;
+      animation: pageFadeIn 1s ease-in forwards;
+    }
+
+    @keyframes pageFadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    header {
+      background-color: rgba(76, 175, 80, 0.8);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    nav {
+      background-color: rgba(51, 51, 51, 0.9);
+    }
+
+    nav ul {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #a0d8ef;
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.85);
+      max-width: 800px;
+      margin: 40px auto;
+      border-radius: 8px;
+    }
+
+    main section {
+      margin-bottom: 40px;
+    }
+
+    section.projects .project-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .project-card {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 200px;
+      text-align: center;
+      padding: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .project-card h3 {
+      margin: 10px 0 5px;
+      font-size: 1.1rem;
+    }
+
+    .project-card p {
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    .project-card .btn {
+      display: inline-block;
+      padding: 6px 12px;
+      background: #4CAF50;
+      color: white;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .project-card .btn:hover {
+      background-color: #45a049;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: rgba(244, 244, 244, 0.9);
+      text-align: center;
+      padding: 15px;
+      border-top: 1px solid #ddd;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        background-attachment: scroll;
+      }
+      .project-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+    <p>One Mistake Cannot Corrected By Another mistake. </p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#projects">PROJECT</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="about" id="about">
+      <h2>Information</h2>
+      <p>Name: Mark Winard S. Rovera.</p>
+      <p>Birthday: March 25, 2007.</p>
+      <p>Age: 18.</p>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2>My Projects</h2>
+      <div class="project-list">
+        <!-- PROJECTS SECTION -->
+        <div class="project-card">
+          <img src="gff.jpeg" alt="Story Project">
+          <h3>THE STORY IN THE BOOK</h3>
+          <p>My creative writing story.</p>
+          <a href="story.html" class="btn" target="_blank">View Story</a>
+        </div>
+
+        <div class="project-card">
+          <img src="s.jpeg" alt="Recipe Project">
+          <h3>MY RECIPE</h3>
+          <p>Recipe site showcasing ingredients and instructions.</p>
+          <a href="gigi.html" class="btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+          <img src="b.jpeg" alt="Order Form Project">
+          <h3>ORDER FORM</h3>
+          <p>Website guides users to easily order the pizza.</p>
+          <a href="ou.html" class="btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+          <img src="more1.jpg" alt="Bike Activity Project">
+          <h3>Bike Website</h3>
+          <p>Activity bike on website.</p>
+          <a href="bike.html" class="btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+          <img src="ihh.jpg" alt="PHP Order Form Project">
+          <h3>PHP Project</h3>
+          <p>PHP order form website.</p>
+          <a href="pph.php" class="btn">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p>Email: santillanwinard@gmail.com</p>
+      <p>Phone: 09501324512</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Simple Website. All rights reserved.</p>
+  </footer>
+</body>
+</html>

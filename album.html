@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects / Album — My Website</title>
+  <style>
+    /* ===== Shared styles (same as index.html) ===== */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      background-color: #f4f4f4;
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      opacity: 0;
+      animation: pageFadeIn 1s ease-in forwards;
+    }
+    @keyframes pageFadeIn {
+      from { opacity: 0; } to { opacity: 1; }
+    }
+    header {
+      background-color: rgba(76,175,80,0.8);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background-color: rgba(51,51,51,0.9);
+    }
+    nav ul {
+      margin:0; padding:0;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #a0d8ef;
+    }
+    main {
+      padding: 20px;
+      background: rgba(255,255,255,0.85);
+      max-width: 900px;
+      margin: 40px auto;
+      border-radius: 8px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    .project-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .project-card {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 200px;
+      text-align: center;
+      padding: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+    }
+    .project-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      transition: transform 0.3s ease;
+    }
+    .project-card:hover img {
+      transform: scale(1.05);
+    }
+    .project-card h3 {
+      margin: 10px 0 5px;
+      font-size: 1.1rem;
+    }
+    .project-card p {
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+    .project-card .btn {
+      display: inline-block;
+      padding: 6px 12px;
+      background: #4CAF50;
+      color: white;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+    .project-card .btn:hover {
+      background-color: #45a049;
+      transform: scale(1.05);
+    }
+    footer {
+      background-color: rgba(244,244,244,0.9);
+      text-align: center;
+      padding: 15px;
+      border-top: 1px solid #ddd;
+    }
+    @media (max-width: 768px) {
+      body {
+        background-attachment: scroll;
+      }
+      .project-card {
+        width: 100%;
+      }
+    }
+    /* ===== End shared styles ===== */
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Projects / Album</h1>
+  </header>
+
+   <nav>
+  <ul>
+    <li><a href="home.html" class="btn">HOME</a></li>
+    <li><a href="album.html" class="btn">PROJECTS</a></li>
+    <li><a href="collection.html" class="btn">ALBUM</a></li>
+    <li><a href="contact.html" class="btn">CONTACT</a></li>
+    <li><a href="about.html" class="btn">ABOUT</a></li>
+    <li><a href="services.html" class="btn">SERVICES</a></li>
+    <li><a href="blog.html" class="btn">BLOG</a></li>
+    <li><a href="gallery.html" class="btn">GALLERY</a></li>
+    <li><a href="faq.html" class="btn">FAQ</a></li>
+    <li><a href="Terms.html" class="btn">TERMS</a></li>
+  </ul>
+</nav>
+
+  <main>
+    <section>
+      <h2>Portfolio</h2>
+      <div class="project-list">
+        <div class="project-card">
+          <img src="gff.jpeg" alt="Story Project">
+          <h3>THE STORY IN THE BOOK</h3>
+          <p>My creative writing story.</p>
+          <a href="story.html" class="btn" target="_blank">View Story</a>
+        </div>
+        <div class="project-card">
+          <img src="s.jpeg" alt="Recipe Project">
+          <h3>MY RECIPE</h3>
+          <p>Recipe site showcasing ingredients and instructions.</p>
+          <a href="gigi.html" class="btn">View Project</a>
+        </div>
+        <div class="project-card">
+          <img src="b.jpeg" alt="Order Form Project">
+          <h3>ORDER FORM</h3>
+          <p>Website to order pizza.</p>
+          <a href="ou.html" class="btn">View Project</a>
+        </div>
+        <div class="project-card">
+          <img src="more1.jpg" alt="Bike Website">
+          <h3>Bike Website</h3>
+          <p>Activity bike on website.</p>
+          <a href="bike.html" class="btn">View Project</a>
+        </div>
+        <div class="project-card">
+          <img src="ihh.jpg" alt="PHP Order Form">
+          <h3>PHP Project</h3>
+          <p>PHP order form website.</p>
+          <a href="pph.php" class="btn">View Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+  </footer>
+
+  <!-- Background music -->
+  <audio autoplay loop>
+    <source src="patlang.mp3" type="audio/mp3">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
